@@ -1,0 +1,42 @@
+{
+  "model": {
+    "in_channels": 10,
+    "base_channels": 32,
+    "heatmap_generator_channels": 16,
+    "heatmap_residual_scale": 1.5,
+    "heatmap_prior": {
+      "edge_softness_m": 0.12,
+      "contact_softness_m": 0.04,
+      "contact_margin_m": 0.0,
+      "uncontacted_sweep_weight": 0.15,
+      "spread_scale": 1.0,
+      "max_spread_m": 1.5,
+      "spread_weight": 0.35,
+      "gravity_m_s2": 9.82,
+      "fallback_sigma_pixels": 6.0,
+      "source_chunk_size": 32
+    }
+  },
+  "loss": {
+    "pos_weight": 5.0,
+    "mask_bce_weight": 1.0,
+    "mask_dice_weight": 1.0,
+    "raw_height_weight": 20.0,
+    "final_height_weight": 10.0,
+    "background_weight": 0.1,
+    "heatmap_prior_weight": 0.01,
+    "heatmap_smooth_weight": 0.001,
+    "heatmap_area_weight": 0.001,
+    "heatmap_center_weight": 0.001,
+    "huber_beta": 0.05
+  },
+  "geometry": {
+    "spacing_x": 0.12788235533333334,
+    "spacing_y": 0.12788235533333334,
+    "height_min_m": 0.0,
+    "height_max_m": 7.829999924,
+    "roi_side_m": 5.2,
+    "roi_size": 52,
+    "approach_offset_m": 1.0
+  }
+}
