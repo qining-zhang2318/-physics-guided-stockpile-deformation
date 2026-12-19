@@ -1,3 +1,10 @@
+## Dataset and pretrained weights
+
+The simulation dataset and pretrained model weights are available
+on [Zenodo](https://doi.org/10.5281/zenodo.25404139).
+
+
+
 # Physics-guided learning for predicting stockpile deformation induced by wheel loader excavation
 
 PyTorch implementation of the two-stage excavation model, main experiments and ablations. The model predicts a signed change in terrain height from the initial surface, initial pose and bucket trajectory.
